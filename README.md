@@ -38,12 +38,17 @@
 - Carregamento com **esqueleto** (skeleton) em todas as listas
 - Layout responsivo e respeito à preferência de menos animações do sistema
 
-## 🛠️ Tecnologias
+## 🛠️ Tecnologias utilizadas
 
-- HTML5 e CSS3 (Grid, Flexbox, variáveis de cor, animações)
-- JavaScript (ES6+), sem frameworks e sem bibliotecas
-- [Tenrai API](https://api.tenrai.org/documentation): API REST não oficial com os dados do MyAnimeList
-- `localStorage` para os favoritos
+- **HTML5:** estrutura das páginas.
+- **CSS3:** estilização e responsividade.
+- **JavaScript (ES6+):** lógica, interatividade e manipulação dinâmica do DOM.
+- **Fetch API:** requisições HTTP e consumo de dados externos.
+- **JSON:** processamento dos dados recebidos.
+- **Tenrai API:** fonte dos dados de animes.
+- **Bootstrap 5.3.8:** componentes e layout.
+- **Git e GitHub:** versionamento do código.
+- **Vercel:** hospedagem e publicação.
 
 ## 🧠 Decisões técnicas
 
