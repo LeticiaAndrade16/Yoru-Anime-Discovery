@@ -1523,7 +1523,6 @@ async function carregarRecomendacoes() {
 
 /* =========================================================
    LANÇAMENTOS DA TEMPORADA (home, sem limite de quantidade)
-   Precisa de <div id="lancamentos"></div> no HTML.
    ========================================================= */
 
 async function carregarTemporada() {
@@ -1565,11 +1564,6 @@ function formatarData(texto) {
   return data.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' });
 }
 
-/**
- * Não sei exatamente quais nomes de campo o /news usa, então aceita
- * os mais comuns. Se algo não aparecer, veja o console.log da página
- * e ajuste os nomes aqui.
- */
 function normalizarNoticia(n) {
   const primeiraTag = Array.isArray(n.tags) ? (n.tags[0]?.name ?? n.tags[0]) : null;
 
