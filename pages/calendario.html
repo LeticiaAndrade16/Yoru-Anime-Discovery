@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="../assets/yoru-favicon.svg">
+    <title>Calendario - Yoru</title>
+</head>
+
+<body>
+
+    <nav id="nav">
+        <a href="./index.html" class="logo">
+            <img src="../img/logo-nav.png" alt="YORU">
+        </a>
+
+        <form class="busca-nav">
+            <span class="icone-busca">⌕</span>
+            <input type="search" name="q" placeholder="Procurar anime...">
+        </form>
+
+        <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="explorar.html">Explorar</a>
+            <a href="calendario.html">Calendário</a>
+            <a href="news.html">Notícias</a>
+            <a href="favoritos.html">Favoritos</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section id="calendario" class="calendario">
+
+            <div class="calendario-header">
+                <h2>Weekly Schedule</h2>
+                <p>Keep track of your favorite anime airing times</p>
+            </div>
+
+            <div class="dias-calendario" id="dias-calendario">
+                <button class="dia ativo" data-day="monday">
+                    <span>SEG</span>
+                    <strong></strong>
+                </button>
+
+                <button class="dia" data-day="tuesday">
+                    <span>TER</span>
+                    <strong></strong>
+                </button>
+
+                <button class="dia" data-day="wednesday">
+                    <span>QUA</span>
+                    <strong></strong>
+                </button>
+
+                <button class="dia" data-day="thursday">
+                    <span>QUI</span>
+                    <strong></strong>
+                </button>
+
+                <button class="dia" data-day="friday">
+                    <span>SEX</span>
+                    <strong></strong>
+                </button>
+
+                <button class="dia" data-day="saturday">
+                    <span>SAT</span>
+                    <strong></strong>
+                </button>
+
+                <button class="dia" data-day="sunday">
+                    <span>SUN</span>
+                    <strong></strong>
+                </button>
+            </div>
+
+            <div id="lista-animes-dia" class="lista-animes-dia">
+                <p>Selecione um dia para visualizar os lançamentos.</p>
+            </div>
+
+        </section>
+
+
+
+    </main>
+    <script src="../JS/script.js"></script>
+</body>
+</html>

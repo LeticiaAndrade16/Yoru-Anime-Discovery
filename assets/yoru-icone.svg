@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+<title id="title">YORU — Anime Discovery</title>
+<desc id="desc">Logo vetorial YORU em roxo, preto e dourado, com lua crescente e estrelas.</desc>
+<defs>
+  <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F0C8FF"/><stop offset=".52" stop-color="#B56BEA"/><stop offset="1" stop-color="#7136B5"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF0B0"/><stop offset=".55" stop-color="#E8B957"/><stop offset="1" stop-color="#A96B25"/>
+  </linearGradient>
+  <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#56317D"/><stop offset="1" stop-color="#21102F"/>
+  </linearGradient>
+  
+</defs>
+<path d="M 205.0 57.5 A 125 125 0 1 0 205.0 302.5 A 97.5 97.5 0 1 1 205.0 57.5 Z" fill="url(#gold)"/><g transform="translate(68 260) scale(0.72)" fill="url(#cloud)" stroke="#8753B5" stroke-width="3">
+      <path d="M0 35 C-35 24 -32 -8 -7 -15 C-5 -48 42 -53 55 -24 C83 -43 117 -19 107 10 C140 20 128 58 96 58 L18 58 C-2 58 -12 47 0 35Z"/>
+      <path d="M27 42 C42 19 65 19 76 35 C87 49 69 60 55 55" fill="none" stroke="#A875D2" stroke-width="2"/>
+    </g><path d="M310 45 Q312.04 59.96 327 62 Q312.04 64.04 310 79 Q307.96 64.04 293 62 Q307.96 59.96 310 45Z" fill="url(#gold)"/><path d="M285 127 Q285.96 134.04 293 135 Q285.96 135.96 285 143 Q284.04 135.96 277 135 Q284.04 134.04 285 127Z" fill="#C98BEE"/><text x="190" y="220" text-anchor="middle" font-family="'Noto Serif JP', serif" font-size="105" fill="#B979E9">夜</text>
+</svg>

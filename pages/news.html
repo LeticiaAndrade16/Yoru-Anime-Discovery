@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+    <title>Notícias - Yoru</title>
+</head>
+
+<body>
+
+    <nav id="nav">
+        <h1>
+            <a href="../index.html" class="logo">
+                <img src="../img/logo-nav.png" alt="Yoru">
+            </a>
+        </h1>
+        <a href="../index.html">Início</a>
+        <a href="calendario.html">Calendário</a>
+        <a href="news.html">Notícias</a>
+        <a href="favoritos.html">Favoritos</a>
+    </nav>
+
+    <main>
+        <section id="noticias" class="noticias">
+
+            <div class="noticias-header">
+                <h2>Notícias</h2>
+                <p id="subtitulo-noticias">Últimas notícias do mundo dos animes</p>
+            </div>
+
+            <form id="busca-noticias" class="filtros-anime">
+                <div class="campo-busca">
+                    <input type="search" id="busca-noticias-texto" placeholder="Buscar notícias de um anime...">
+                </div>
+                <button type="submit" class="filtro destaque">Buscar</button>
+            </form>
+
+            <div id="lista-noticias"></div>
+
+        </section>
+    </main>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+<title id="title">YORU — Anime Discovery</title>
+<desc id="desc">Logo vetorial YORU em roxo, preto e dourado, com lua crescente e estrelas.</desc>
+<defs>
+  <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F0C8FF"/><stop offset=".52" stop-color="#B56BEA"/><stop offset="1" stop-color="#7136B5"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF0B0"/><stop offset=".55" stop-color="#E8B957"/><stop offset="1" stop-color="#A96B25"/>
+  </linearGradient>
+  <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#56317D"/><stop offset="1" stop-color="#21102F"/>
+  </linearGradient>
+  
+</defs>
+<path d="M 130.0 26.5 A 75 75 0 1 0 130.0 173.5 A 58.5 58.5 0 1 1 130.0 26.5 Z" fill="url(#gold)"/><path d="M205 15 Q206.2 23.8 215 25 Q206.2 26.2 205 35 Q203.8 26.2 195 25 Q203.8 23.8 205 15Z" fill="url(#gold)"/><text x="315" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="8" fill="url(#purple)">YORU</text>
+<text x="610" y="116" font-family="'Noto Serif JP', serif" font-size="54" fill="#B77AE8">夜</text>
+</svg>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="./assets/yoru-favicon.svg">
+    <title>YORU - Anime Discovery</title>
+</head>
+
+<body>
+
+
+    <nav id="nav">
+        <a href="./home.html" class="logo">
+            <img src="./img/logo-nav.png" alt="YORU">
+        </a>
+
+        <form class="busca-nav">    
+            <span class="icone-busca">⌕</span>
+            <input type="search" name="q" placeholder="Procurar anime...">
+        </form>
+
+        <div class="nav-links">
+            <a href="./pages/explorar.html">Explorar</a>
+            <a href="./pages/calendario.html">Calendário</a>
+            <a href="./pages/news.html">Notícias</a>
+            <a href="./pages/favoritos.html">Favoritos</a>
+        </div>
+    </nav>
+
+
+    <main>
+        <div id="destaques" class="destaques"></div>
+        <section id="resultado" class="anime">
+            <!-- Os cards serão adicionados pelo JavaScript -->
+        </section>
+        <!--<h2 class="secao-titulo">Top 10 animes</h2-->
+        <div class="top-layout">
+
+            <!-- Conteúdo do Top 10 -->
+            <section class="top-conteudo">
+                <h2 class="secao-titulo">Top 10 animes</h2>
+                <div id="top-anime"></div>
+            </section>
+
+            <!-- Painel lateral -->
+            <aside class="painel-lateral">
+                <h2 class="secao-titulo">Proximas Estreias</h2>
+                <div id="proximas-estreias"></div>
+            </aside>
+
+        </div>
+        <div id="top-anime"></div>
+        <div class="anime"></div>
+        <h2 class="secao-titulo">Recomendações</h2>
+        <div id="recomendacoes"></div>
+        <h2 class="secao-titulo">Lançamentos da Temporada</h2>
+        <div id="lancamentos"></div>
+    </main>
+    <script src="./JS/script.js"></script>
+</body>
+</html>

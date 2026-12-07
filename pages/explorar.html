@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="./assets/yoru-favicon.svg">
+    <title>YORU - Anime Discovery</title>
+</head>
+
+<body>
+
+    <nav id="nav">
+        <a href="../index.html" class="logo">
+            <img src="../img/logo-nav.png" alt="YORU">
+        </a>
+
+        <form class="busca-nav">
+            <span class="icone-busca">⌕</span>
+            <input type="search" name="q" placeholder="Procurar anime...">
+        </form>
+
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="explorar.html">Explorar</a>
+            <a href="calendario.html">Calendário</a>
+            <a href="news.html">Notícias</a>
+            <a href="favoritos.html">Favoritos</a>
+        </div>
+    </nav>
+
+    <main>
+        <form id="busca-anime" class="filtros-anime">
+            <!-- Pesquisa -->
+            <div class="campo-busca">
+                <span class="icone-busca">⌕</span>
+                    <input type="search" id="busca" placeholder="Search anime...">
+            </div>
+
+            <!-- Gênero -->
+            <select id="genero" class="filtro">
+                <option value="">Generos</option>
+                <option value="1">Action</option>
+                <option value="2">Adventure</option>
+                <option value="4">Comedy</option>
+                <option value="8">Drama</option>
+                <option value="10">Fantasy</option>
+                <option value="22">Romance</option>
+            </select>
+
+            <!-- Tema -->
+            <select id="tema" class="filtro">
+                <option value="">Temas</option>
+                <option value="Military">Military</option>
+                <option value="School">School</option>
+                <option value="Isekai">Isekai</option>
+                <option value="Time Travel">Time Travel</option>
+            </select>
+
+            <!-- Temporada -->
+            <select id="temporada" class="filtro destaque">
+                <option value="">Temporada</option>
+                <option value="winter">Winter 2026</option>
+                <option value="spring">Spring 2026</option>
+                <option value="summer">Summer 2026</option>
+                <option value="fall">Fall 2026</option>
+            </select>
+
+            <!-- Formato -->
+            <select id="tipo" class="filtro">
+                <option value="">Tipos</option>
+                <option value="tv">TV</option>
+                <option value="movie">Movie</option>
+                <option value="ova">OVA</option>
+                <option value="special">Special</option>
+            </select>
+
+            <!-- Status -->
+            <select id="status" class="filtro">
+                <option value="">Status</option>
+                <option value="airing">Currently Airing</option>
+                <option value="complete">Completed</option>
+                <option value="upcoming">Upcoming</option>
+            </select>
+
+            <button type="submit" hidden></button>
+
+        </form>
+        <section id="resultado" class="anime">
+    </main>
+    <script src="../JS/script.js"></script>
+</body>
+</html>
