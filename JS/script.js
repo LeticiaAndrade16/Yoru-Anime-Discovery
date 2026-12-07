@@ -1471,6 +1471,18 @@ async function carregarProximasEstreias() {
 
 
 /* =========================================================
+   RODAPÉ
+   ========================================================= */
+
+/** Escreve o ano atual onde houver <span data-ano></span>. */
+function preencherAno() {
+  document.querySelectorAll('[data-ano]').forEach(elemento => {
+    elemento.textContent = new Date().getFullYear();
+  });
+}
+
+
+/* =========================================================
    TOP 10 (home)
    ========================================================= */
 
@@ -1926,3 +1938,4 @@ carregarNoticias();
 carregarDetalhes();
 carregarFavoritos();
 carregarProximasEstreias();
+preencherAno();

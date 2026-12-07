@@ -1908,3 +1908,98 @@ a.card-top:focus-visible {
     grid-column: 2;
   }
 }
+
+
+/* =========================================================
+   RODAPÉ
+   ========================================================= */
+.rodape {
+  margin-top: 3rem;
+  background: #1a0f2b;
+  border-top: 1px solid #64245f;
+  color: #a79bb8;
+  font-size: 14px;
+}
+
+.rodape a {
+  color: #ffffffcc;
+  text-decoration: none;
+}
+
+.rodape a:hover {
+  color: #f2c14e;
+}
+
+.rodape-conteudo {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.rodape-marca img {
+  display: block;
+  width: auto;
+  height: 42px;
+  margin-bottom: 10px;
+}
+
+.rodape-marca p {
+  margin: 0;
+  max-width: 280px;
+}
+
+.rodape-links h4 {
+  margin: 0 0 10px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  color: #f2c14e;
+}
+
+.rodape-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* faixa de baixo: créditos e direitos */
+.rodape-base {
+  border-top: 1px solid #392044;
+  font-size: 12px;
+}
+
+.rodape-base-conteudo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+}
+
+.rodape-base p {
+  margin: 0;
+}
+
+.rodape-base a {
+  color: #f2c14e;
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .rodape-conteudo {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rodape-marca {
+    grid-column: 1 / -1;
+  }
+}
