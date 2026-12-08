@@ -408,16 +408,19 @@ input, button {
    ========================================================= */
 
 /* Top 10: uma fileira de 5 (rola para o lado em telas pequenas) */
-#top-anime {
-  display: grid;
-  grid-template-columns: repeat(5, 150px);
-  justify-content: center;
-  gap: 1rem;
-  overflow-x: auto;
-  padding: 1rem 1.5rem;
-  scrollbar-width: thin;
-  scrollbar-color: #ff9966 transparent;
+/* Top 10 Animes */
+#top-anime,
+#top-filme {
+    display: grid;
+    grid-template-columns: repeat(5, 150px);
+    justify-content: center;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 1rem 1.5rem;
+    scrollbar-width: thin;
+    scrollbar-color: #ff9966 transparent;
 }
+
 
 /* Recomendações e Lançamentos: quantos cards couberem por linha,
    sem limite de quantidade (a lista cresce para baixo) */
@@ -953,22 +956,28 @@ input, button {
 }
 
 
-
 .top-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 350px;
-    gap: 25px;
-    align-items: start;
-    margin: 40px 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  gap: 25px;
+  align-items: start;
+  margin: 40px 20px;
 }
 
 .top-conteudo {
     min-width: 0;
 }
 
+
+.top-principal {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  min-width: 0;
+}
+
 /* =========================================================
    PAINEL LATERAL (home)
-   Cole este bloco no final do seu style.css
    ========================================================= */
 .painel-lateral {
   align-self: start;        /* não estica até o fim da página */
@@ -1048,9 +1057,6 @@ input, button {
   color: #f2c14e;
 }
 
-/* ---- se quiser o painel ao lado do conteúdo (PC) ----
-   Envolva o conteúdo principal e o <aside> numa div com esta classe:
-   <div class="layout-home"> <div>...conteúdo...</div> <aside>...</aside> </div> */
 .layout-home {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 300px;
@@ -1060,7 +1066,6 @@ input, button {
   padding: 0 20px;
 }
 
-/* no celular o painel vai para baixo e deixa de acompanhar a rolagem */
 @media (max-width: 900px) {
   .layout-home {
     grid-template-columns: 1fr;

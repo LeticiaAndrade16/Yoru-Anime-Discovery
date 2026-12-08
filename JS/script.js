@@ -23,6 +23,7 @@ try { localStorage.removeItem('yoru:traducoes'); } catch { /* sem acesso ao arma
 const formBusca = document.getElementById('busca-anime');
 const resultado = document.getElementById('resultado');
 const topAnime = document.getElementById('top-anime');
+const topFilme = document.getElementById('top-filme');
 const recomendacoes = document.getElementById('recomendacoes');
 const lancamentos = document.getElementById('lancamentos');       // lista da home
 const destaques = document.getElementById('destaques');           // carrossel do topo da home
@@ -1500,6 +1501,24 @@ async function carregarTop() {
   }
 }
 
+/* =========================================================
+   TOP 10 FILMES (home)
+   ========================================================= */
+async function carregarTopFilme(){
+  if (!topFilme) return;
+
+  mostrarEsqueleto(topFilme, 10);
+
+  try {
+    const json = await buscarJSON(`${API}/top/anime?type=movie`);
+    topFilme.replaceChildren(...json.data.slice(0, 10).map(criarCardTop));
+  } catch (error) {
+    console.error(error);
+    topFilme.textContent = 'Não foi possível carregar o top 10 de filmes.';
+  }
+}
+
+
 
 /* =========================================================
    RECOMENDAÇÕES (home)
@@ -1925,6 +1944,7 @@ botaoNoticias?.addEventListener('click', () => {
 iniciarFiltros();
 carregarDestaques();
 carregarTop();
+carregarTopFilme();
 carregarRecomendacoes();
 carregarTemporada();
 iniciarCalendario();
