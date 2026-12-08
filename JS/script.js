@@ -69,6 +69,106 @@ function el(tag, className, text) {
 // Guarda os pedidos já feitos: a mesma URL não é pedida duas vezes (poupa o limite da API)
 const cacheRequisicoes = new Map();
 
+
+// Controla a fila de requisições
+let filaRequisicoes = Promise.resolve();
+let ultimaRequisicao = 0;
+
+// Intervalo mínimo entre requisições
+const INTERVALO_REQUISICOES = 800;
+
+// Aguarda determinado tempo
+function aguardar(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+/**
+ * Faz o fetch, controla a fila de requisições
+ */
+function buscarJSON(url) {
+
+  // Se a URL já foi solicitada, reutiliza a promessa
+  if (cacheRequisicoes.has(url)) {
+    return cacheRequisicoes.get(url);
+  }
+
+  const requisicao = filaRequisicoes.then(async () => {
+
+    // Evita iniciar várias requisições ao mesmo tempo
+    const tempoDecorrido = Date.now() - ultimaRequisicao;
+    const tempoEspera = Math.max(
+      0,
+      INTERVALO_REQUISICOES - tempoDecorrido
+    );
+
+    if (tempoEspera > 0) {
+      await aguardar(tempoEspera);
+    }
+
+    let tentativa = 0;
+    const maxTentativas = 3;
+
+    while (true) {
+
+      ultimaRequisicao = Date.now();
+
+      const response = await fetch(url);
+
+      // Tratamento de limite de requisições
+      if (response.status === 429 && tentativa < maxTentativas) {
+
+        const retryAfter = response.headers.get('Retry-After');
+
+        let tempoRetry;
+
+        if (retryAfter !== null) {
+          const segundos = Number(retryAfter);
+
+          tempoRetry = Number.isFinite(segundos)
+            ? segundos * 1000
+            : Math.max(0, Date.parse(retryAfter) - Date.now());
+        } else {
+          // Espera progressivamente mais tempo
+          tempoRetry = 1500 * (2 ** tentativa);
+        }
+
+        tentativa++;
+
+        console.warn(
+          `API sobrecarregada. Nova tentativa ${tentativa}/${maxTentativas} em ${Math.ceil(tempoRetry / 1000)}s.`
+        );
+
+        await aguardar(tempoRetry);
+        continue;
+      }
+
+      if (!response.ok) {
+        throw new Error(`Erro ${response.status} ao consultar ${url}`);
+      }
+
+      return await response.json();
+    }
+  });
+
+  // Mantém a fila funcionando mesmo se uma requisição falhar
+  filaRequisicoes = requisicao.catch(() => {});
+
+  // Guarda a requisição no cache
+  cacheRequisicoes.set(url, requisicao);
+
+  // Remove do cache se falhar, permitindo uma nova tentativa futura
+  requisicao.catch(() => {
+    if (cacheRequisicoes.get(url) === requisicao) {
+      cacheRequisicoes.delete(url);
+    }
+  });
+
+  return requisicao;
+}
+
+
+
+
 /** Faz o fetch e devolve o JSON, lançando erro se a resposta não for 2xx. */
 function buscarJSON(url) {
   if (!cacheRequisicoes.has(url)) {
