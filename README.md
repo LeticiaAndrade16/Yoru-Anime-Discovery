@@ -118,8 +118,3 @@ yoru/
 
 [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) · [GitHub](https://github.com/SEU-USUARIO)
 
-|---|---|---|
-| ![](docs/home.png) | ![](docs/detalhes.png) | ![](docs/calendario.png) |
-
-Um GIF curto (10 a 15 segundos) mostrando busca, detalhes e favoritos costuma chamar mais atenção que prints parados.
--->
